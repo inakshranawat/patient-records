@@ -1,0 +1,14 @@
+[
+  { "id": 1, "name": "Aisha Verma", "age": 29, "contact": "+91 98765 43210", "address": "Bengaluru, KA", "notes": "Allergic to penicillin" },
+  { "id": 2, "name": "Rohan Gupta", "age": 42, "contact": "+91 91234 56789", "address": "Pune, MH" },
+  { "id": 3, "name": "Sneha Iyer", "age": 35, "contact": "+91 99876 54321", "address": "Mumbai, MH", "notes": "Hypertension" },
+  { "id": 4, "name": "Arjun Singh", "age": 51, "contact": "+91 90909 11223", "address": "Delhi, DL" },
+  { "id": 5, "name": "Neha Sharma", "age": 24, "contact": "+91 90000 11122", "address": "Jaipur, RJ" },
+  { "id": 6, "name": "Karan Malhotra", "age": 38, "contact": "+91 93456 77889", "address": "Chennai, TN", "notes": "Diabetic" },
+  { "id": 7, "name": "Priya Nair", "age": 30, "contact": "+91 98888 77665", "address": "Kochi, KL" },
+  { "id": 8, "name": "Rahul Mehta", "age": 47, "contact": "+91 95555 44332", "address": "Ahmedabad, GJ" },
+  { "id": 9, "name": "Ishita Roy", "age": 27, "contact": "+91 92222 33445", "address": "Kolkata, WB" },
+  { "id": 10, "name": "Vikram Desai", "age": 33, "contact": "+91 94444 55667", "address": "Surat, GJ" }
+]
+
+
